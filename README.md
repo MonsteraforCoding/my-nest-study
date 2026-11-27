@@ -32,4 +32,4 @@
 
 ### Nest JS 설치 방법
 
-- 터미널에서 "pnpm add -g @nestjs/cli" 명령어로 설치 후, "nest new" 혹은 "nest new my-nest-study(프로젝트명)"로 프로젝트 생성 가능합니다.
+- 터미널에서 "npm i -g @nestjs/cli" 또는 "pnpm add -g @nestjs/cli" 명령어로 설치 후, "nest new" 혹은 "nest new my-nest-study(프로젝트명)"로 프로젝트를 생성합니다.
